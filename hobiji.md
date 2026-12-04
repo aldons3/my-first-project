@@ -1,0 +1,3 @@
+ēst
+gulēt
+dzīvot
